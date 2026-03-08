@@ -1,0 +1,128 @@
+.flex-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.flex-item {
+    width: calc(50% - 20px);
+    background-color: lightblue;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+}
+
+.large {
+    width: calc(100% - 20px);
+}
+
+@media screen and (max-width: 1024px) {
+    .flex-item {
+        width: calc(100% - 20px);
+    }
+}
+
+.flex-containerb2 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.flex-itemb2 {
+    width: calc(25% - 10px);
+    background-color: pink;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+}
+
+
+/* màn hình tablet */
+
+@media screen and (max-width: 1024px) {
+    .flex-itemb2 {
+        width: calc(50% - 10px);
+    }
+}
+
+
+/* màn hình mobile */
+
+@media screen and (max-width: 768px) {
+    .flex-itemb2 {
+        width: calc(100% - 10px);
+    }
+}
+
+.flex-containerb3 {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.flex-itemb3 {
+    width: calc(50% - 10px);
+    background-color: black;
+    color: white;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+}
+
+@media screen and (max-width: 768px) {
+    .flex-itemb3 {
+        width: calc(100% - 10px);
+    }
+}
+
+.header {
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+nav ul {
+    list-style: none;
+    /* mật dấu chấm mặc định của thẻ ul */
+    display: flex;
+    gap: 20px;
+}
+
+.banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    height: 500px;
+    font-size: 100px;
+    color: #cecece;
+}
+
+.information {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-left: 10px;
+}
+
+.item {
+    width: calc(50% - 10px);
+    background-color: #ebeaea;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 4px;
+}
+
+.item-large {
+    width: calc(100% - 10px);
+}
+
+@media screen and (max-width: 1024px) {
+    .item {
+        width: calc(100% - 10px);
+    }
+}
